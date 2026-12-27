@@ -1,0 +1,6 @@
+{
+  "name": "Live Weather Dashboard",
+  "description": "Real-time weather forecast dashboard with live city search, 5-day forecasts, hourly trends, and interactive atmospheric metrics using asynchronous Fetch API.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
